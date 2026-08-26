@@ -184,3 +184,29 @@ This repository contains the following project deliverables:
  Conclusion
 
 The project demonstrates how Business Intelligence and Power BI can be used to transform business data into actionable insights. The analysis supports data-driven decision-making.
+
+
+## Week 4 – HealthConnect Experience Lab
+
+### Data Analytics Track
+
+During Week 4, the project focus transitioned to the HealthConnect Clinic appointment dataset. The objective of the Data Analytics track is to investigate patterns and factors associated with appointment no-shows and identify insights that may support better appointment management and patient engagement.
+
+### Resources Reviewed
+- HealthConnect Appointment Dataset
+- HealthConnect Data Dictionary
+
+### Week 4 Work Completed
+- Reviewed the dataset structure and Data Dictionary.
+- Conducted an initial data quality assessment.
+- Identified variables relevant to appointment attendance and no-shows.
+- Defined business questions related to appointment no-shows.
+- Identified five potential KPIs linked to the business questions.
+- Developed an initial descriptive and comparative analysis approach.
+- Documented key assumptions, limitations, risks, and dependencies.
+
+### Week 5 Focus
+The next stage will focus on detailed data analysis, KPI calculation, comparison of no-show rates across relevant groups, and the use of tables and visualizations to communicate findings.
+
+
+
