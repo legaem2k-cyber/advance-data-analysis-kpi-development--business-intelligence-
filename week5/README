@@ -1,1 +1,84 @@
+HealthConnect Experience Lab – Week 5
+Data Analytics Track
+Project Overview
 
+HealthConnect Clinic is a fictional healthcare provider seeking to reduce missed appointments, understand appointment attendance patterns, improve appointment slot utilisation, and provide better administrative support to patients.
+
+Week 5 focused on moving from project planning into practical data analysis and implementation, building on the foundation established during Week 4.
+
+Week 5 Objectives
+
+The main objectives for Week 5 were to:
+
+Prepare and review the HealthConnect appointment data.
+Conduct exploratory data analysis.
+Develop relevant KPIs.
+Analyse appointment attendance and no-show patterns.
+Create visualisations using Excel and Power BI.
+Identify meaningful business insights.
+Develop recommendations for HealthConnect Clinic.
+Document limitations and areas for further analysis.
+Data Preparation
+
+The HealthConnect Appointment Dataset was reviewed using the HealthConnect Data Dictionary. Data quality checks included reviewing variables, data types, missing values, duplicates and consistency of the records.
+
+The original dataset was not overwritten. Analysis and derived work were saved separately.
+
+Exploratory Data Analysis
+
+The analysis focused on appointment outcomes and factors that may be associated with missed appointments, including:
+
+Age groups
+Appointment outcomes
+Booking lead time
+Reminder status
+Previous appointment history
+Previous no-shows
+Other relevant appointment characteristics
+KPI Development
+
+Key performance indicators were developed to help HealthConnect understand appointment attendance and no-show behaviour.
+
+The KPIs and analysis were calculated and visualised using Excel and Power BI.
+
+Visualisation
+
+An initial analytical dashboard was developed in Power BI to communicate key appointment patterns and findings clearly.
+
+Excel was also used to support calculations, pivot-table analysis and preparation of the analytical results.
+
+Key Findings
+
+The Week 5 analysis identified meaningful patterns in appointment attendance and no-show behaviour. These findings provide HealthConnect with evidence that can support efforts to reduce missed appointments and improve the use of appointment slots.
+
+Detailed findings and recommendations are included in the Week 5 analysis documentation.
+
+Recommendations
+
+Based on the analysis, HealthConnect should use the identified attendance and no-show patterns to improve appointment management, monitor high-risk patterns and investigate opportunities for more effective reminder and follow-up strategies.
+
+Further analysis can be conducted in Week 6 to strengthen the findings and support the development of the wider HealthConnect solution.
+
+Cross-Track Collaboration
+
+The Data Analytics work has a potential dependency with the Data Science track because the KPIs and no-show findings can provide useful information for future modelling and prediction work.
+
+Limitations
+
+The HealthConnect dataset is fictional and anonymised. Therefore, findings should be interpreted within the context of the available dataset and should not automatically be assumed to represent real-world patient behaviour.
+
+Week 6 Focus
+
+The proposed Week 6 focus is to build on the Week 5 findings, refine the analysis, support cross-track integration where required, and contribute further insights to the HealthConnect project.
+
+Files
+
+The Week 5 folder contains the supporting analysis files, including:
+
+Analysis Report Week 5
+Excel Analysis
+Power BI Analysis
+Project Summary for Week 5
+Findings and Recommendations for Week 5
+
+#AnalystLabAfrica
