@@ -1,0 +1,199 @@
+Advanced Data Analysis, KPI Development and Business Intelligence
+
+Project Overview
+
+This document provides an overview of my data analytics and business intelligence project work. The work focused on analysing business performance, developing key performance indicators (KPIs), creating visualisations, and using data-driven insights to support decision-making.
+
+The project included two main areas:
+
+Business Intelligence and Sales Performance Analysis
+
+HealthConnect Clinic Experience Lab — Improving Patient Appointment Attendance and Healthcare Support Using Data and AI
+
+Together, these areas strengthened my practical skills in data analysis, KPI development, business intelligence, reporting, problem-solving, and teamwork.
+
+Part 1: Business Intelligence and Sales Performance Analysis
+
+Project Objective
+
+The objective was to analyse company sales and profitability and identify insights that could support better business decisions.
+
+Business Questions
+
+The analysis explored:
+
+Overall sales and profitability performance.
+
+Differences in performance across regions.
+
+Sales contributions from customer segments.
+
+Product and category performance.
+
+High- and low-performing products.
+
+Sales and profit trends over time.
+
+The relationship between discounting and profitability.
+
+KPIs for monitoring business performance.
+
+Key Performance Indicators (KPIs)
+
+Total Sales
+
+Total Orders
+
+Total Profit
+
+Average Sales per Order
+
+Profit Margin
+
+Average Profit per Order
+
+Key Findings
+
+The analysis identified the following patterns in the dataset:
+
+The West region recorded the highest sales and profit.
+
+The Consumer segment contributed the largest share of sales.
+
+Technology was the highest-selling product category.
+
+Several individual products made significant contributions to profit.
+
+2017 was the highest-performing year.
+
+November 2017 was the strongest-performing month.
+
+Tools and Skills
+
+Microsoft Power BI
+
+DAX
+
+Data analysis
+
+KPI development
+
+Data visualisation
+
+Business intelligence
+
+Business performance reporting
+
+Deliverables
+
+Business Intelligence Overview Report
+
+Business Performance Analysis Power BI file
+
+Business Performance Dashboard PDF
+
+Business Performance Analysis Executive Summary
+
+Part 2: HealthConnect Clinic Experience Lab
+
+Project Overview
+
+The HealthConnect Clinic Experience Lab focused on improving patient appointment attendance and healthcare support through data analysis and collaborative project development.
+
+The project investigated appointment attendance and no-show patterns to identify insights and recommendations that could support better appointment management and patient engagement.
+
+This was a collaborative project completed across Weeks 4–8 during my data analytics internship with Analytic Lab Africa.
+
+Week 4: Problem Understanding and Solution Planning
+
+Activities included:
+
+Reviewing the HealthConnect Appointment Dataset and Data Dictionary.
+
+Examining the dataset structure and conducting an initial data quality assessment.
+
+Identifying variables relevant to appointment attendance and no-shows.
+
+Defining business questions.
+
+Identifying five potential KPIs.
+
+Planning descriptive and comparative analysis.
+
+Documenting assumptions, limitations, risks, and dependencies.
+
+Week 5: Analysis and Initial Development
+
+Activities included:
+
+Preparing and reviewing appointment data.
+
+Conducting exploratory data analysis.
+
+Developing relevant KPIs.
+
+Analysing attendance and no-show patterns.
+
+Creating visualisations and an initial analytical dashboard using Excel and Power BI.
+
+Identifying insights and developing recommendations.
+
+Documenting findings, limitations, and opportunities for further analysis.
+
+The findings highlighted patterns in appointment attendance and no-show behaviour that could help inform appointment management and follow-up strategies.
+
+Week 6: Integration, Development and Validation
+
+Activities focused on integrating project components, validating the integration, improving the work, and identifying and resolving integration issues.
+
+Week 7: Testing, Refinement and End-to-End Validation
+
+Activities included testing project components, identifying quality or functional issues, refining and retesting the work, and preparing testing evidence for the next stage.
+
+Week 8: Final Integration and Presentation
+
+The final stage focused on completing project integration and preparing the work for presentation.
+
+Tools and Skills
+
+Microsoft Excel
+
+Microsoft Power BI
+
+KPI development
+
+Exploratory data analysis
+
+Data visualisation
+
+Reporting and recommendations
+
+Problem-solving
+
+Collaboration and teamwork
+
+Important Consideration
+
+The HealthConnect dataset was fictional and anonymised. Findings should be interpreted within the context of the project dataset and should not automatically be generalised to real-world patient behaviour.
+
+Project Learning and Outcomes
+
+This project experience strengthened my ability to approach analytical work in a structured way, from understanding business questions and reviewing data to developing KPIs, analysing patterns, presenting findings, and communicating recommendations.
+
+It also helped me develop practical experience with Excel and Power BI, business intelligence, data visualisation, documentation, validation, and collaborative problem-solving.
+
+I am continuing to build on this foundation by developing my SQL skills and expanding my data analytics portfolio.
+
+Technologies
+
+Microsoft Excel
+
+Microsoft Power BI
+
+DAX
+
+SQL — currently developing through separate practice exercises
+
+Acknowledgement
+
+Completed during my data analytics internship with Analytic Lab Africa.
